@@ -1,10 +1,26 @@
 # 🧪 Backend — LabGuardian AI
 
-\<p align="center">   \<strong>API REST para la gestión inteligente, segura y centralizada de laboratorios clínicos.\</strong> \</p>
+<p align="center">
+  <strong>API REST para la gestión inteligente, segura y centralizada de laboratorios clínicos.</strong>
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Node.js-Backend-339933?style=for-the-badge&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-Backend-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)" alt="Node.js"/>   \<img src="[https://img.shields.io/badge/Express-4-000000?style=for-the-badge&logo=express&logoColor=white](https://img.shields.io/badge/Express-4-000000?style=for-the-badge\&logo=express\&logoColor=white)" alt="Express"/>   \<img src="[https://img.shields.io/badge/TypeScript-7-3178C6?style=for-the-badge&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-7-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)" alt="TypeScript"/>   \<img src="[https://img.shields.io/badge/Zod-Validation-3E67B1?style=for-the-badge](https://img.shields.io/badge/Zod-Validation-3E67B1?style=for-the-badge)" alt="Zod"/>   \<img src="[https://img.shields.io/badge/Groq-AI-orange?style=for-the-badge](https://img.shields.io/badge/Groq-AI-orange?style=for-the-badge)" alt="Groq"/> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Node.js-Backend-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/Express-4-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express"/>
+  <img src="https://img.shields.io/badge/TypeScript-7-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/Zod-Validation-3E67B1?style=for-the-badge" alt="Zod"/>
+  <img src="https://img.shields.io/badge/Groq-AI-orange?style=for-the-badge" alt="Groq"/>
+</p>
 
-\<p align="center">   \<a href="[https://github.com/isairey/Backend-LabGuardian](https://github.com/isairey/Backend-LabGuardian)">     \<strong>Repositorio del Backend\</strong>   \</a>   ·   \<a href="[https://github.com/isairey/FrontEnd-LabGuardianIA](https://github.com/isairey/FrontEnd-LabGuardianIA)">     \<strong>Frontend\</strong>   \</a> \</p>
+<p align="center">
+  <a href="https://github.com/isairey/Backend-LabGuardian">
+    <strong>Repositorio del Backend</strong>
+  </a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/isairey/FrontEnd-LabGuardianIA">
+    <strong>Frontend</strong>
+  </a>
+</p>
 
 ---
 
