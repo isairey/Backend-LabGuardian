@@ -377,10 +377,10 @@ Este proyecto se distribuye bajo la licencia MIT. Consulta el archivo [`LICENSE`
 
 ---
 
-\<p align="center">
-&#x20; \<strong>LABGUARDIAN AI\</strong>
-\</p>
+<p align="center">
+&#x20; <strong>LABGUARDIAN AI</strong>
+</p>
 
-\<p align="center">
+<p align="center">
 &#x20; Inteligencia artificial · Gestión clínica · Seguridad · Trazabilidad
-\</p>
+</p>
